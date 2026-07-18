@@ -83,8 +83,8 @@ public class Matricula {
 
                     if (notaPrerrequisito == 10.0) {
                         resultadoMatricula +=
-                                "\n¡Felicidades! Ha sido seleccionado como "
-                                + "Tutor de Programación del PUCE TEC "
+                                "\n¡FELICITACIONES! fue seleccionado como"
+                                + "Tutor de Programacion de PECE TEC "
                                 + "para este semestre.";
                     }
 
