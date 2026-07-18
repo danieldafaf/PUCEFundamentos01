@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Matricula {
 
-    public static void main(String[] args) {
+public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
 
@@ -13,8 +13,7 @@ public class Matricula {
                 ===========================================
                 """);
 
-        String nombreEstudiante;
-
+        String nombreEstudiante = "";
         String materiaPrerrequisito = "Fundamentos de Programación";
         double notaPrerrequisito = 0.0;
 
