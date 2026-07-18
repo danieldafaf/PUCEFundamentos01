@@ -1,32 +1,27 @@
-# PUCEFundamentos01
-## 🚀 Taller Autónomo - Operación Código Legacy
+Fase 1
+Para que sirve esta aplicacion 
+Esta aplicacion sirve para poder validar las matriculas de los estudiantes para la carrera de desarrollo de software esta busca como objetivo verificar si un estudiante cumple con los requisitos academicos para poder matricularse en la asignatura 
+Este sistema solicita la informacion del estudiante ademas identifica si es un alumno de reingreso o de primer semestre cuando respondemos la calificacion este programa "revisa" la calificacion que obtuvimos en Fundamentos de Programacion para determinar si se puede continuar con el proceso de matricula
+ Resolucion de problema 
+ La aplicacion busca automatizar la validacion del prerrequisito academico para la asignatura asi en vez de revisar manualmente el historial y la calificacion del estudiante, el sistema realiza la comprobacion de forma automatica y determina si se puede continuar con el proceso de la matricula 
+ Flujo de datos
 
-Bienvenidos a su primer reto de mantenimiento de software. En el mundo real, rara vez crearán sistemas desde cero; la mayor parte del tiempo heredarán código escrito por otras personas, a menudo sin documentación, con nombres confusos y errores ocultos.
+Asi funciona el sistema:
 
-Hoy asumen el rol de **Analistas de Desarrollo**. El departamento de TI del PUCE TEC les ha entregado el módulo beta de validación de matrículas escrito en Java 25. El programador anterior fue reasignado y dejó el trabajo a medias.
-
-El sistema compila, pero tiene fallos estructurales graves. Su objetivo es entenderlo, arreglarlo y mejorarlo.
-
----
-
-### Misión de la Semana (Trabajo en Grupos)
-
-### Fase 1: Ingeniería Inversa
-* **Clonen** este repositorio y creen una rama (`branch`) con el nombre de su grupo.
-* **Lean** el código línea por línea. Usen herramientas de IA si lo necesitan, pero *solo para entender*, no para reescribir.
-* **Expliquen** en el archivo `README.md` de forma clara y objetiva qué problema resuelve esta aplicación y describan el flujo de datos.
-
-### Fase 2: Refactorización y Debugging
-* **Nombres vagos:** El código está lleno de variables como `usr`, `m1`, `n1`, `p1`. Renómbrenlas usando las buenas prácticas de la industria para que el código sea legible.
-* **El Bug Oculto:** Si ejecutan el programa y registran a un estudiante nuevo (que no es de reingreso), el sistema colapsa abruptamente al evaluar la materia destino. Encuentren la línea exacta que causa la excepción, entiendan por qué ocurre lógicamente y apliquen la solución en el código.
-
-### Fase 3: Nueva Funcionalidad (Requerimiento del Cliente)
-Dirección Académica ha solicitado un cambio urgente en la regla de negocio:
-
-> Si un estudiante aprueba el prerrequisito con una calificación perfecta de **10.0**, el sistema no solo debe aprobar la matrícula, sino imprimir el siguiente mensaje destacado: *"¡Felicidades! Ha sido seleccionado como Tutor de Programación del PUCE TEC para este semestre."*
-
----
-
-### Entregables Finales
-* **Pull Request:** Suban sus cambios a GitHub y abran un *Pull Request* hacia el repositorio original. Se evaluará el historial de commits para validar el trabajo en equipo.
-* **Video de Defensa Técnica (Máximo 3 minutos):** Incluyan el enlace al video en la descripción de su Pull Request. En la grabación deben demostrar la aplicación funcionando sin errores en la terminal, explicar dónde estaba el error oculto y cómo lo solucionaron, y mostrar el código refactorizado con la nueva funcionalidad implementada.
+Primero se muestra el encabezado del sistema de matrícula.
+Despues se solicita el nombre del estudiante.
+Nos pregunta si el estudiante es de reingreso o arrastre.
+Respondemos Sí (S):
+Entonces se registra la materia Fundamentos de Programación en su historial.
+Y se solicita la calificación obtenida en dicha materia.
+Si se responde No (N):
+El estudiante se registra como estudiante de primer semestre.
+El sistema muestra la materia que el estudiante desea cursar (Estructuras de Datos) e informa el prerrequisito necesario.
+El estudiante decide si desea solicitar el cupo.
+Si solicita el cupo, el sistema verifica si el estudiante posee el prerrequisito en su historial académico.
+Si cumple el prerrequisito, se evalúa la nota obtenida:
+Si la nota es mayor o igual a 7.0, la matrícula es aprobada.
+Si la nota es 10.0, además se muestra un mensaje de reconocimiento como Tutor de Programación.
+Si la nota es menor a 7.0, la matrícula es rechazada.
+Si el estudiante no posee el prerrequisito, la matrícula también es rechazada.
+Finalmente, el sistema muestra el resultado del proceso.

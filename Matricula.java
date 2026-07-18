@@ -14,6 +14,7 @@ public class Matricula {
                 """);
 
         String nombreEstudiante;
+
         String materiaPrerrequisito = "Fundamentos de Programación";
         double notaPrerrequisito = 0.0;
 
@@ -25,7 +26,7 @@ public class Matricula {
         System.out.print("¿Es estudiante de reingreso o arrastre? (S/N): ");
         String opcionReingreso = scanner.nextLine();
 
-        // Se inicializa como arreglo vacío para evitar NullPointerException.
+
         String[] historialMaterias = new String[0];
 
         if (opcionReingreso.equalsIgnoreCase("S")) {
@@ -83,9 +84,8 @@ public class Matricula {
 
                     if (notaPrerrequisito == 10.0) {
                         resultadoMatricula +=
-                                "\n¡FELICITACIONES! fue seleccionado como"
-                                + "Tutor de Programacion de PECE TEC "
-                                + "para este semestre.";
+                                "\n¡Felicidades! fue seleccionado como Tutor de Programacion"
+                                + "del PUCE TEC para este semestre.";
                     }
 
                 } else {
